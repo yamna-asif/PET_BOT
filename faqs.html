@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQs | PETBot Industries</title>
+<link rel="icon" type="image/png" href="image-Photoroom (1).png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root{
+  --carolina:#4b9cd3;
+  --multi-blue-start:#5b92e5;
+  --multi-blue-end:#6a5acd;
+  --blue-purple:#6a5acd;
+}
+body{
+  font-family:'Inter', sans-serif;
+  background:linear-gradient(135deg, var(--carolina), var(--blue-purple));
+  color:#fff;
+  overflow-x:hidden;
+}
+.navbar{
+  background:linear-gradient(135deg, var(--carolina), var(--blue-purple));
+  padding:18px 0;
+}
+.navbar-brand{color:#fff;font-weight:700;display:flex;align-items:center;gap:10px;}
+.navbar-brand img{height:40px;}
+.nav-link{color:#fff!important;position:relative;}
+.nav-link::after{content:'';position:absolute;left:0;bottom:-5px;width:0;height:2px;background:linear-gradient(90deg,var(--multi-blue-start),var(--multi-blue-end));transition:.3s;}
+.nav-link:hover::after{width:100%;}
+.section{padding:100px 0;}
+.section-title{text-align:center;font-weight:700;margin-bottom:40px;color:#fff;}
+/* FAQ */
+.accordion-item{background:rgba(255,255,255,0.12);border:none;border-radius:14px;margin-bottom:15px;color:#fff;backdrop-filter:blur(6px);}
+.accordion-button{background:transparent;color:#fff;font-weight:600;}
+.accordion-button:not(.collapsed){background:linear-gradient(90deg,var(--multi-blue-start),var(--multi-blue-end));color:#fff;}
+.accordion-body{background:rgba(255,255,255,0.1);color:#fff;border-radius:0 0 14px 14px;}
+/* Query Form */
+.query-box{background:rgba(255,255,255,0.12);padding:30px;border-radius:18px;backdrop-filter:blur(8px);}
+.query-box input,.query-box textarea{background:rgba(255,255,255,0.2);border:none;color:#fff;}
+.query-box input::placeholder,.query-box textarea::placeholder{color:#eee;}
+.btn-main{background:linear-gradient(90deg,var(--multi-blue-start),var(--multi-blue-end));color:#fff;border-radius:30px;padding:12px 30px;font-weight:600;}
+/* SOCIAL LINKS */
+.social a{
+  color:#fff;
+  margin:0 10px;
+  transition: color 0.3s;
+}
+.social a:hover{ color: var(--multi-blue-start); }
+
+footer{background:linear-gradient(135deg,var(--carolina),var(--blue-purple));padding:40px 0;text-align:center;color:#fff;}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+  <a class="navbar-brand" href="index.html">
+    <img src="image-Photoroom (1).png" alt="" height="40">
+    PETBot
+  </a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav ms-auto gap-4">
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+      <li class="nav-item"><a class="nav-link active" href="faqs.html">FAQs</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+    </ul>
+  </div>
+</div>
+</nav>
+
+<!-- FAQS -->
+<header class="py-5 text-center" style="background:linear-gradient(135deg, var(--carolina), var(--multi-blue-start)); color:white; margin-top:70px;">
+  <div class="container">
+    <h1 class="fw-bold">Frequently Asked Questions</h1>
+    <p class="mt-2">Find answers to the most common queries about our products and services</p>
+  </div>
+</header>
+<section class="section">
+  <div class="container">
+    <div class="accordion" id="faqList">
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q1">1. What types of bottles do you manufacture?</button></h2><div id="q1" class="accordion-collapse collapse"><div class="accordion-body">We manufacture PET, PP, and PC bottles for water, cosmetics, pharma, chemicals, oils, and more.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">2. Do you offer custom mold design?</button></h2><div id="q2" class="accordion-collapse collapse"><div class="accordion-body">Yes, we provide fully customized packaging and bottle mold development.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">3. Can I order bottles in bulk?</button></h2><div id="q3" class="accordion-collapse collapse"><div class="accordion-body">Yes, bulk and wholesale orders are available with fast delivery.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q4">4. Do you ship nationwide?</button></h2><div id="q4" class="accordion-collapse collapse"><div class="accordion-body">We ship across the world and also support international buyers.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q5">5. What is the minimum order quantity?</button></h2><div id="q5" class="accordion-collapse collapse"><div class="accordion-body">MOQ depends on bottle type usually starts from 1,000–5,000 pieces.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q6">6. Do you provide samples?</button></h2><div id="q6" class="accordion-collapse collapse"><div class="accordion-body">Yes, samples can be provided upon request.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q7">7. Are your bottles food‑grade?</button></h2><div id="q7" class="accordion-collapse collapse"><div class="accordion-body">All bottles are manufactured using certified food‑grade PET/PP materials.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q8">8. Do you make caps and closures?</button></h2><div id="q8" class="accordion-collapse collapse"><div class="accordion-body">Yes, we produce caps, closures, and jar lids.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q9">9. How long is the delivery time?</button></h2><div id="q9" class="accordion-collapse collapse"><div class="accordion-body">Delivery typically takes 3–7 days depending on order quantity.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q10">10. Can I request custom colors?</button></h2><div id="q10" class="accordion-collapse collapse"><div class="accordion-body">Yes, we offer transparent, tinted, solid, and custom colored bottles.</div></div></div>
+    </div>
+    <!-- QUERY -->
+    <h2 class="section-title mt-5">Still Have A query? Let Us Know</h2>
+    <div class="query-box">
+      <form id="queryForm" class="p-4 shadow rounded" style="background:var(--multi-blue-start); color:white;">
+      
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Type your message..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100" style="background:var(--carolina); border:none;">Send Message</button>
+      <p id="formStatus" class="mt-3 fw-semibold text-center"></p>
+    </form>
+<script>
+  document.getElementById('queryForm').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    let name = document.getElementById('name').value.trim();
+    let email = document.getElementById('email').value.trim();
+    let message = document.getElementById('message').value.trim();
+    let status = document.getElementById('formStatus');
+
+    if(!name || !email || !message){
+      status.style.color = 'red';
+      status.textContent = 'Please fill in all fields before submitting.';
+      return;
+    }
+
+    status.style.color = 'green';
+    status.textContent = 'Form submitted successfully!';
+
+    document.getElementById('queryForm').reset();
+  });
+</script>
+    </div>
+
+  </div>
+</section>
+<!-- SOCIAL LINKS -->
+<section class="py-4 text-center">
+  <h4 class="fw-bold mb-3" style="color:white;">Connect With Us</h4>
+  <a href="https://www.instagram.com/" target="_blank" class="mx-2 social-link">
+    <i class="fab fa-instagram"></i> Instagram
+  </a>
+  <a href="https://www.facebook.com/" target="_blank" class="mx-2 social-link">
+    <i class="fab fa-facebook-f"></i> Facebook
+  </a>
+  <a href="https://www.linkedin.com/" target="_blank" class="mx-2 social-link">
+    <i class="fab fa-linkedin-in"></i> LinkedIn
+  </a>
+</section>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<style>
+.social-link{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition: all 0.3s ease;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+}
+.social-link:hover{
+  background: linear-gradient(90deg, var(--multi-blue-start), var(--carolina));
+  padding:5px 12px;
+  border-radius:25px;
+  color:white;
+  text-decoration:none;
+}
+</style>
+<footer>
+  © 2025 PETBot Industries. All Rights Reserved.
+  <br><br>
+  <button onclick="downloadDOC()" class="btn btn-light">Download as DOC</button>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function downloadDOC() {
+  var content = document.documentElement.innerHTML;
+  var header = "<html xmlns:o='urn:schemas-microsoft-com:office:office' " +
+               "xmlns:w='urn:schemas-microsoft-com:office:word' " +
+               "xmlns='http://www.w3.org/TR/REC-html40'>";
+  var fullHTML = header + "<head><meta charset='UTF-8'></head><body>" + content + "</body></html>";
+
+  var blob = new Blob(['\ufeff', fullHTML], {
+    type: 'application/msword'
+  });
+
+  var url = URL.createObjectURL(blob);
+  var link = document.createElement('a');
+  link.href = url;
+  link.download = "products_petbot.doc";
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PETBot Industries | Products</title>
+<link rel="icon" type="image/png" href="image-Photoroom (1).png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+:root{
+  --carolina:#4b9cd3;
+  --multi-blue-start:#5b92e5;
+  --multi-blue-end:#6a5acd;
+  --blue-purple:#6a5acd;
+}
+
+
+body{
+  font-family:'Inter', sans-serif;
+  background: linear-gradient(135deg, var(--carolina), var(--blue-purple));
+  color:#fff;
+  overflow-x:hidden;
+  margin:0;
+}
+
+/* NAVBAR */
+.navbar{
+  background: linear-gradient(135deg, var(--carolina), var(--blue-purple));
+  padding:18px 0;
+}
+.navbar-brand{
+  font-weight:700;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  letter-spacing:0.5px;
+}
+.nav-link{
+  color:#fff !important;
+  font-weight:500;
+  position:relative;
+  cursor: pointer;
+}
+.nav-link::after{
+  content:''; position:absolute; left:0; bottom:-5px; width:0; height:2px;
+  background:linear-gradient(90deg, var(--multi-blue-start), var(--multi-blue-end));
+  transition:0.3s ease;
+}
+.nav-link:hover::after{ width:100%; }
+
+/* HERO */
+.hero-product {
+  padding: 120px 20px 60px;
+  text-align: center;
+  background: linear-gradient(135deg, var(--carolina), var(--blue-purple));
+  color: #fff;
+  border-radius: 18px;
+  margin-bottom: 40px;
+}
+.hero-product h1{ font-size:3rem; font-weight:700; margin-bottom:15px; }
+.hero-product p{ font-size:1.2rem; opacity:0.9; }
+
+
+.product-categories .category-btn {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.product-categories .category-btn.active,
+.product-categories .category-btn:hover {
+  background: linear-gradient(90deg, var(--multi-blue-start), var(--multi-blue-end));
+  color: #fff;
+}
+
+/* PRODUCT CARDS */
+.product-card .card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.product-card .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+.product-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+.product-card .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.product-card .card-body h5 {
+  font-weight: 600;
+  color:#fff;
+}
+.product-card .card-body p {
+  font-size:0.95rem;
+  color:#eee;
+  margin-bottom:5px;
+}
+.product-card .card-body .price {
+  font-weight:700;
+  color:#ffd700;
+  margin-bottom:5px;
+}
+.product-card .card-body .quantity {
+  font-style:italic;
+  font-size:0.9rem;
+  margin-bottom:10px;
+}
+.btn-main{
+  background: linear-gradient(90deg, var(--multi-blue-start), var(--multi-blue-end));
+  color:#fff;
+  padding:10px 20px;
+  border-radius:30px;
+  font-weight:600;
+  transition:all 0.3s ease;
+  margin-top:auto;
+}
+.btn-main:hover{
+  transform:translateY(-2px);
+  background: linear-gradient(90deg, var(--blue-purple), var(--multi-blue-start));
+}
+/* SOCIAL LINKS */
+.social a{
+  color:#fff;
+  margin:0 10px;
+  transition: color 0.3s;
+}
+.social a:hover{ color: var(--multi-blue-start); }
+
+/* FOOTER */
+footer{
+  background: linear-gradient(135deg, var(--carolina), var(--blue-purple));
+  color:#fff;
+  padding:40px 0;
+  text-align:center;
+  font-size:0.9rem;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="image-Photoroom (1).png" alt="" height="40">
+      PETBot
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto gap-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#all-products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-product">
+  <div class="container">
+    <h1>Our Premium Products</h1>
+    <p>Explore our wide range of PET, PP, and PC bottles, jars, caps, and custom packaging solutions. Each product is designed with quality, safety, and innovation in mind. Request a quote for any product to start your order today.</p>
+  </div>
+</section>
+
+<!-- CATEGORY FILTER -->
+<section class="product-categories">
+  <div class="container text-center mb-4">
+    <button class="category-btn active" data-filter="all">All</button>
+    <button class="category-btn" data-filter="bottles">Plastic Packaging</button>
+    <button class="category-btn" data-filter="preforms">Metal</button>
+    <button class="category-btn" data-filter="jars">Jars</button>
+    <button class="category-btn" data-filter="caps">Glass</button>
+    <button class="category-btn" data-filter="custom">Industrial</button>
+    <button class="category-btn" data-filter="pharma">Pharmaceutical</button>
+    <button class="category-btn" data-filter="cosmetic">Cosmetic</button>
+  </div>
+</section>
+
+<!-- PRODUCT-->
+<section class="section product-grid" id="all-products">
+  <div class="container">
+    <div class="row g-4">
+
+      
+      <div class="col-md-4 product-card" data-category="bottles">
+        <div class="card">
+          <img src="bottled water.jpg" class="card-img-top" alt="Bottled Water 500ml/1L">
+          <div class="card-body">
+            <h5>Bottled Water 500ml/1L</h5>
+            <p class="quantity">500ml/1L</p>
+            <p class="price">Rs. 23.00</p>
+            <p>Durable PET bottles for beverages and water packaging.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="bottles">
+        <div class="card">
+          <img src="Plastic spray bottles.jpg" class="card-img-top" alt="Plastic Spray Bottles">
+          <div class="card-body">
+            <h5>Plastic spray bottles</h5>
+            <p class="quantity">500ml</p>
+            <p class="price">Rs. 30.00</p>
+            <p>High-quality spray bottles suitable for various uses.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="bottles">
+        <div class="card">
+          <img src="pl with metal.png" class="card-img-top" alt="Plastic bottles with metal caps">
+          <div class="card-body">
+            <h5>Plastic Bottles with Metal Caps</h5>
+            <p class="quantity">2L</p>
+            <p class="price">Rs. 35.00</p>
+            <p>Plastic bottles with metal caps, combining durability with premium appearance.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="col-md-4 product-card" data-category="preforms">
+        <div class="card">
+          <img src="metal bottles.webp" class="card-img-top" alt="Insulated Metal bottles">
+          <div class="card-body">
+            <h5>Insulated round metal bottles</h5>
+            <p class="quantity">250-750ml</p>
+            <p class="price">Rs. 100.00</p>
+            <p>Insulated botttles to keep beverages hot or cold for upto 12hrs</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="preforms">
+        <div class="card">
+          <img src="custom.jpg" class="card-img-top" alt="Customized Metal Bottles">
+          <div class="card-body">
+            <h5>Custommized Metal Bottles</h5>
+            <p class="quantity">1L/2L</p>
+            <p class="price">Rs. 150.00</p>
+            <p>Durable preform suitable for medium bottles.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="preforms">
+        <div class="card">
+          <img src="tin.jpg" class="card-img-top" alt="Tin cans">
+          <div class="card-body">
+            <h5>Custom Tin cans</h5>
+            <p class="quantity">150ml</p>
+            <p class="price">Rs. 20.00</p>
+            <p>High-quality tin cans for carbonated soft drinks</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 product-card" data-category="jars">
+        <div class="card">
+          <img src="glass jars.webp" class="card-img-top" alt="Glass Jars">
+          <div class="card-body">
+            <h5>Glass Jars</h5>
+            <p class="quantity">450gm</p>
+            <p class="price">Rs. 150.00</p>
+            <p>Pet jars perfect for Jams and spreads.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="jars">
+        <div class="card">
+          <img src="metal jars.jpg" class="card-img-top" alt="Custom Metal Jars">
+          <div class="card-body">
+            <h5>Customized Metal Jars</h5>
+            <p class="quantity">350gm</p>
+            <p class="price">Rs. 130.00</p>
+            <p>Metal jars perfect for spices, sugar, coffee and much more.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="jars">
+        <div class="card">
+          <img src="plastic jars.png" class="card-img-top" alt="Plastic jars">
+          <div class="card-body">
+            <h5>Plastic jars</h5>
+            <p class="quantity">300gm</p>
+            <p class="price">Rs. 50.00</p>
+            <p>Durable, convenient plastic jars perfect for storing household stuff.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="col-md-4 product-card" data-category="caps">
+        <div class="card">
+          <img src="glass bot.png" class="card-img-top" alt="Glass bottles">
+          <div class="card-body">
+            <h5>Glass bottles</h5>
+            <p class="quantity">200ml/300ml</p>
+            <p class="price">Rs. 150.00</p>
+            <p>Glass bottles perfect for storing syrups, juices or beverages.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="caps">
+        <div class="card">
+          <img src="wine glass bottles.png" class="card-img-top" alt="Glass wine bottles">
+          <div class="card-body">
+            <h5>Glass wine bottles</h5>
+            <p class="quantity">100ml-1L</p>
+            <p class="price">Rs. 150.00 - 250.00</p>
+            <p>Glass wine bottles for classic, elegant presentation while offering premium beverages.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="caps">
+        <div class="card">
+          <img src="mini glass.jpg" class="card-img-top" alt="Mini Bottles with cork">
+          <div class="card-body">
+            <h5>Mini glass cork bottles</h5>
+            <p class="quantity">30ml</p>
+            <p class="price">Rs. 15.00</p>
+            <p>Perfect for arts and crafts.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 product-card" data-category="custom">
+        <div class="card">
+          <img src="industrial.jpg" class="card-img-top" alt="Custom industrial containers">
+          <div class="card-body">
+            <h5>Industrial Containers</h5>
+            <p class="quantity">Varies</p>
+            <p class="price">Contact for Pricing</p>
+            <p>Tailor-made containers for safely storing, handling, transporting industrial substances.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="custom">
+        <div class="card">
+          <img src="industrial.png" class="card-img-top" alt="Industrial Bottles">
+          <div class="card-body">
+            <h5>Industrial bottles</h5>
+            <p class="quantity">Varies</p>
+            <p class="price">Contact for Pricing</p>
+            <p>Perfect industrial bottles for industrial operations and manufacturing industries.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="custom">
+        <div class="card">
+          <img src="gasoline.png" class="card-img-top" alt="Automotive Bottles">
+          <div class="card-body">
+            <h5>Automotive Bottles</h5>
+            <p class="quantity">Varies</p>
+            <p class="price">Contact for Pricing</p>
+            <p>Corrosion resistance bottles ideal for garages and retail automotive products.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 product-card" data-category="pharma">
+        <div class="card">
+          <img src="pharma1.jpg" class="card-img-top" alt="Pharma bottles">
+          <div class="card-body">
+            <h5>Pharmaceutical containers</h5>
+            <p class="quantity">50gm</p>
+            <p class="price">Rs. 10.00</p>
+            <p>Ideal for hospitals, pharmacies for storing painkillers, vitamins or prescripted medicines.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="pharma">
+        <div class="card">
+          <img src="injection-glass-bottles-with-blank-white-label.jpg" class="card-img-top" alt="Injection bottles">
+          <div class="card-body">
+            <h5>Injection bottles</h5>
+            <p class="quantity">10ml</p>
+            <p class="price">Rs. 10.00</p>
+            <p>Perfect for administering sterile liquid medications, injectable solutions, vaccines.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="pharma">
+        <div class="card">
+          <img src="pharma bottles.png" class="card-img-top" alt="Pharma Syrup bottles">
+          <div class="card-body">
+            <h5>Pharmaceutical Syrup Bottles</h5>
+            <p class="quantity">250ml/300ml</p>
+            <p class="price">Rs. 15.00</p>
+            <p>Ideal for stroing cough syrups, liquid medicines etc.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 product-card" data-category="cosmetic">
+        <div class="card">
+          <img src="cosmetic serm.png" class="card-img-top" alt="Custom serum bottles">
+          <div class="card-body">
+            <h5>Custom serum bottles</h5>
+            <p class="quantity">30ml-50ml</p>
+            <p class="price">Rs. 25.00</p>
+            <p>Premium bottles perfect for serums, essential oils much more.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="cosmetic">
+        <div class="card">
+          <img src="cosmetic pumps.png" class="card-img-top" alt="Cosmetic Pump bottles">
+          <div class="card-body">
+            <h5>Cosmetic Pump Bottles</h5>
+            <p class="quantity">100ml-500ml</p>
+            <p class="price">Rs. 40.00</p>
+            <p>Elegant pump bottles for lotions, facewashes.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 product-card" data-category="cosmetic">
+        <div class="card">
+          <img src="cosmetic tube.webp" class="card-img-top" alt="Cosmetic tube Bottle">
+          <div class="card-body">
+            <h5>Cosmetic tube bottles</h5>
+            <p class="quantity">Wide range</p>
+            <p class="price">Rs. 30.00 - 55.00</p>
+            <p>Ideal for dispensing gels, creams, lotions, facewashes preventing product waste.</p>
+            <a href="contact.html" class="btn btn-main">Request Quote</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FORM -->
+<section id="quote-form" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" style="color:#ffffff;">Request a Quote / Place an Order</h2>
+    <div id="form-success" class="text-center mb-3" style="display:none; color:#32cd32; font-weight:700;"></div>
+    <form id="requestForm" class="contact-form mx-auto" style="max-width:600px; backdrop-filter: blur(10px); background: rgba(255,255,255,0.08); border-radius: 18px; padding: 30px;">
+      
+      <div class="mb-3">
+        <label for="name" class="form-label" style="color:#fff;">Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Your Name">
+        <div class="form-alert mt-1">Please enter your name.</div>
+      </div>
+      
+      <div class="mb-3">
+        <label for="email" class="form-label" style="color:#fff;">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="Your Email">
+        <div class="form-alert mt-1">Please enter a valid email.</div>
+      </div>
+      
+      <div class="mb-3">
+        <label for="phone" class="form-label" style="color:#fff;">Phone</label>
+        <input type="tel" class="form-control" id="phone" placeholder="Your Phone Number">
+        <div class="form-alert mt-1">Please enter your phone number.</div>
+      </div>
+      
+      <div class="mb-3">
+        <label for="product" class="form-label" style="color:#fff;">Product</label>
+        <select id="product" class="form-control">
+          <option value="">Select a Product</option>
+
+          <!-- Bottles -->
+          <option value="Bottled Water 500ml">Bottled Water 500ml</option>
+          <option value="Bottled Water 1L">Bottled Water 1L</option>
+          <option value="Plastic Spray Bottles 500ml">Plastic Spray Bottles 500ml</option>
+          <option value="Plastic Bottles with Metal Caps 2L">Plastic Bottles with Metal Caps 2L</option>
+          <option value="Insulated Round Metal Bottles 250-750ml">Insulated Round Metal Bottles 250-750ml</option>
+          <option value="Custom Metal Bottles 1L/2L">Custom Metal Bottles 1L/2L</option>
+          <option value="Tin Cans 150ml">Tin Cans 150ml</option>
+
+          <!-- Jars -->
+          <option value="Glass Jars 450gm">Glass Jars 450gm</option>
+          <option value="Custom Metal Jars 350gm">Custom Metal Jars 350gm</option>
+          <option value="Plastic Jars 300gm">Plastic Jars 300gm</option>
+
+          <!-- Caps / Glass Bottles -->
+          <option value="Glass Bottles 200ml/300ml">Glass Bottles 200ml/300ml</option>
+          <option value="Glass Wine Bottles 100ml-1L">Glass Wine Bottles 100ml-1L</option>
+          <option value="Mini Glass Cork Bottles 30ml">Mini Glass Cork Bottles 30ml</option>
+
+          <!-- Industrial / Custom -->
+          <option value="Industrial Containers">Industrial Containers</option>
+          <option value="Industrial Bottles">Industrial Bottles</option>
+          <option value="Automotive Bottles">Automotive Bottles</option>
+
+          <!-- Pharmaceutical -->
+          <option value="Pharmaceutical Containers 50gm">Pharmaceutical Containers 50gm</option>
+          <option value="Injection Bottles 10ml">Injection Bottles 10ml</option>
+          <option value="Pharmaceutical Syrup Bottles 250ml/300ml">Pharmaceutical Syrup Bottles 250ml/300ml</option>
+
+          <!-- Cosmetic -->
+          <option value="Custom Serum Bottles 30-50ml">Custom Serum Bottles 30-50ml</option>
+          <option value="Cosmetic Pump Bottles 100ml-500ml">Cosmetic Pump Bottles 100ml-500ml</option>
+          <option value="Cosmetic Tube Bottles">Cosmetic Tube Bottles</option>
+        </select>
+        <div class="form-alert mt-1">Please select a product.</div>
+      </div>
+      
+      <div class="mb-3">
+        <label for="quantity" class="form-label" style="color:#fff;">Quantity</label>
+        <input type="number" class="form-control" id="quantity" placeholder="Enter Quantity">
+        <div class="form-alert mt-1">Please enter quantity.</div>
+      </div>
+      
+      <div class="mb-3">
+        <label for="message" class="form-label" style="color:#fff;">Custom Message</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Any additional requirements"></textarea>
+      </div>
+      
+      <div class="text-center">
+        <button type="submit" class="btn btn-main">Submit Request</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+<style>
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 0.75rem;
+    color: #fff;
+    background: rgba(255,255,255,0.05);
+    transition: all 0.3s;
+  }
+
+  .contact-form input::placeholder,
+  .contact-form textarea::placeholder,
+  .contact-form select {
+    color: rgba(255,255,255,0.7);
+  }
+
+  .contact-form input:focus,
+  .contact-form textarea:focus,
+  .contact-form select:focus {
+    outline: none;
+    border-color: var(--carolina);
+    box-shadow: 0 0 10px rgba(75,156,211,0.5);
+    background: rgba(255,255,255,0.1);
+  }
+
+  .form-alert {
+    color: #ff3c00;
+    font-size: 0.875rem;
+    display: none;
+    font-weight: 500;
+  }
+
+  #form-success {
+    animation: fadein 0.5s ease forwards;
+    font-size: 1rem;
+  }
+
+  @keyframes fadein {
+    from { opacity: 0; transform: translateY(-10px);}
+    to { opacity: 1; transform: translateY(0);}
+  }
+</style>
+
+<script>
+  const form = document.getElementById('requestForm');
+  const successMsg = document.getElementById('form-success');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    let valid = true;
+    
+    form.querySelectorAll('.form-alert').forEach(alert => alert.style.display = 'none');
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const product = document.getElementById('product').value;
+    const quantity = document.getElementById('quantity').value.trim();
+
+    if(!name){ document.getElementById('name').nextElementSibling.style.display='block'; valid=false; }
+    if(!email){ document.getElementById('email').nextElementSibling.style.display='block'; valid=false; }
+    if(!phone){ document.getElementById('phone').nextElementSibling.style.display='block'; valid=false; }
+    if(!product){ document.getElementById('product').nextElementSibling.style.display='block'; valid=false; }
+    if(!quantity || quantity <=0){ document.getElementById('quantity').nextElementSibling.style.display='block'; valid=false; }
+
+    if(!valid) return;
+
+    successMsg.innerText = "Form submitted successfully!";
+    successMsg.style.display = 'block';
+
+    setTimeout(()=>{
+      form.reset();
+      successMsg.style.display = 'none';
+    }, 2000);
+  });
+
+  document.querySelectorAll('.product-card .btn-main').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.getElementById('quote-form').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+<!-- SOCIAL LINKS -->
+<section class="py-4 text-center">
+  <h4 class="fw-bold mb-3" style="color:white;">Connect With Us</h4>
+  <a href="https://www.instagram.com/" target="_blank" class="mx-2 social-link">
+    <i class="fab fa-instagram"></i> Instagram
+  </a>
+  <a href="https://www.facebook.com/" target="_blank" class="mx-2 social-link">
+    <i class="fab fa-facebook-f"></i> Facebook
+  </a>
+  <a href="https://www.linkedin.com/" target="_blank" class="mx-2 social-link">
+    <i class="fab fa-linkedin-in"></i> LinkedIn
+  </a>
+</section>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<style>
+.social-link{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition: all 0.3s ease;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+}
+.social-link:hover{
+  background: linear-gradient(90deg, var(--multi-blue-start), var(--carolina));
+  padding:5px 12px;
+  border-radius:25px;
+  color:white;
+  text-decoration:none;
+}
+</style>
+<footer>
+  © 2025 PETBot Industries. All Rights Reserved.
+  <br><br>
+  <button onclick="downloadDOC()" class="btn btn-light">Download as DOC</button>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+const categoryBtns = document.querySelectorAll('.category-btn');
+const productCards = document.querySelectorAll('.product-card');
+
+categoryBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    categoryBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.getAttribute('data-filter');
+    productCards.forEach(card => {
+      if(filter === 'all' || card.getAttribute('data-category') === filter) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+<script>
+function downloadDOC() {
+  var content = document.documentElement.innerHTML;
+  var header = "<html xmlns:o='urn:schemas-microsoft-com:office:office' " +
+               "xmlns:w='urn:schemas-microsoft-com:office:word' " +
+               "xmlns='http://www.w3.org/TR/REC-html40'>";
+  var fullHTML = header + "<head><meta charset='UTF-8'></head><body>" + content + "</body></html>";
+
+  var blob = new Blob(['\ufeff', fullHTML], {
+    type: 'application/msword'
+  });
+
+  var url = URL.createObjectURL(blob);
+  var link = document.createElement('a');
+  link.href = url;
+  link.download = "products_petbot.doc";
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+</script>
+</body>
+</html>
